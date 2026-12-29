@@ -1,0 +1,23 @@
+:root { --md-text-font: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Noto Sans JP", Meiryo, sans-serif; }
+.md-grid { max-width: 65rem; }
+.md-content { min-width: 0; }
+.md-content__inner { max-width: 900px; margin: 0 auto; padding: 1.2rem 1.2rem 2rem; }
+.md-typeset { font-size: 16px; line-height: 1.8; }
+.md-typeset h1 { font-size: 28px; font-weight: 700; color: var(--md-default-fg-color); letter-spacing: -.02em; line-height: 1.4; margin-bottom: 1.2rem; }
+.md-typeset h2 { font-size: 22px; font-weight: 650; line-height: 1.5; border-bottom: 1px solid var(--md-default-fg-color--lightest); padding-bottom: .35rem; margin-top: 1.8rem; }
+.md-typeset h3 { font-size: 18px; font-weight: 650; }
+.md-header, .md-tabs { background: var(--md-default-bg-color); color: var(--md-default-fg-color); box-shadow: none; border-bottom: 1px solid var(--md-default-fg-color--lightest); }
+.md-header__button, .md-header__title, .md-tabs__link { color: var(--md-default-fg-color); }
+.md-search__form { background: var(--md-default-fg-color--lightest); }
+.md-search__input, .md-search__input::placeholder, .md-search__icon { color: var(--md-default-fg-color); }
+.md-nav { font-size: 13px; line-height: 1.55; }
+.md-nav__link--active { font-weight: 700; }
+.md-sidebar--secondary { display: none; }
+.md-typeset table:not([class]) { font-size: 14px; line-height: 1.6; border-radius: 6px; }
+.md-typeset table:not([class]) td, .md-typeset table:not([class]) th { padding: .45rem .65rem; }
+.md-typeset table:not([class]) th { background: var(--md-default-fg-color--lightest); }
+.md-typeset .mermaid { overflow-x: auto; padding: .75rem 0; }
+.md-typeset .mermaid svg { max-width: none !important; height: auto; display: block; margin: auto; }
+.md-footer, .md-footer-meta { background: var(--md-default-bg-color); color: var(--md-default-fg-color); border-top: 1px solid var(--md-default-fg-color--lightest); }
+.md-footer__link, .md-footer__title, .md-footer__direction, .md-copyright { color: var(--md-default-fg-color); }
+@media (max-width: 600px) { .md-content__inner { padding: .8rem .65rem 1.5rem; } .md-typeset h1 { font-size: 24px; } }
